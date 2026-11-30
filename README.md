@@ -1,5 +1,8 @@
 # econ-lens · 曼昆透镜
 
+> 想用经济学看懂真实决策而不是背教科书？econ-lens（曼昆透镜）把《经济学原理》的概念当透镜，输出「一句话定义 + 曼昆视角 + 挂到你的情境 + 常见误用 + 下一步行动」的透镜卡片（内置场景路由）。用法：描述你的决策/现象，它会唤醒对应概念。
+
+
 把曼昆《经济学原理》的概念当成一副「透镜」，戴在真实决策和现象上看。不输出教科书定义的堆砌，而是输出能改变下一步行动的诊断。
 
 ## 它做什么
@@ -34,3 +37,7 @@ clawhub install econ-lens
 ## 作者
 
 [@bonniegeng-max](https://github.com/bonniegeng-max) · 同系列：game-lens（博弈透镜，随读《博弈论》生长中）
+
+---
+
+巴扎嘿（AI 实操分享）· 博客：bonnieai.me · 更多 skill：ClawHub @bonniegeng-max
